@@ -1,0 +1,22 @@
+body {
+font-family: arial,helvetica,sans-serif;
+margin: 0px 50px 200px 300px;
+margin-top: 0px;
+margin-right: 50px;
+margin-bottom: 200px;
+margin-left: 300px;
+}
+#container {
+margin: 0 auto;
+width: 600px;
+background: #FFFFFF;
+}
+#content {
+clear: left;
+padding: 20px;
+}
+*:focus {
+border-width:2px;
+border-style:dotted;
+border-color:#ff8800;
+}

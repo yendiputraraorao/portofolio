@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p id="nilai"></p>
+<p id="keterangan"></p>
+
+<script>
+let nilai   =87;
+document.getElementById("nilai").innerHTML = "Nilai Ujian " +nilai;
+    if (nilai > 85) {
+        document.getElementById("keterangan").innerHTML = "Selamat Anda LULUS Grade A";
+    }
+    else if(nilai >75){
+        document.getElementById("keterangan").innerHTML = "Selamat Anda LULUS Grade B";
+    }
+    else{
+        document.getElementById("keterangan").innerHTML = "Maaf Anda Gagal";
+    }
+</script>
+</body>
+</html>

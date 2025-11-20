@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Operators</h1>
+
+
+<p id="demo">Penjumlahan </p>
+<p id="kurang">Penjumlahan </p>
+<p id="kali">Perkalian </p>
+<p id="bagi">Pembagian </p>
+<h2 id="modulus"></h2>
+<button id="tTambah">+</button>
+
+<script>
+let x = 5;
+let y = 6;
+let sum = x + y;
+let kurang = x - y;
+let kali = x * y;
+let bagi = x / y;
+let modulus = x % y;
+
+document.getElementById("demo").innerHTML = "Penjumlahan "+x+ "+"+y+"=" + sum;
+document.getElementById("kurang").innerHTML = "Pengurangan "+x+ "-"+y+"=" + kurang;
+document.getElementById("kali").innerHTML = "Perkalian "+x+ "x"+y+"=" + kali;
+document.getElementById("bagi").innerHTML = "Pembagian "+x+ ":"+y+"=" + bagi;
+document.getElementById("modulus").innerHTML = "Sisa Bagi "+x+ ":"+y+"=" + modulus;
+</script>
+
+</body>
+</html>
